@@ -14,8 +14,6 @@ aliases:
 
 **Autores:** Peter Jay Salzman, Michael Burian, Ori Pomerantz, Bob Mottram, Jim Huang **Versión:** 1.0.6 — 4 de marzo de 2026 **Fuente:** https://sysprog21.github.io/lkmpg/ **Licencia:** Open Software License v3.0
 
-> **Nota sobre esta versión:** Los comentarios de código fuente han sido traducidos al español para facilitar el estudio. El texto explicativo se mantiene en inglés para máxima fidelidad al material original. Todo el código fuente es funcional y fiel al original. *(Nota del traductor: El texto original indicaba esto, pero a continuación se ha traducido todo el documento al castellano como fue solicitado para facilitar tu estudio en Obsidian).*
-
 ---
 
 ### 1 Introducción
